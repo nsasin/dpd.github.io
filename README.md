@@ -1,5 +1,4 @@
-# DPD Tracker — Atos / Coloplast
-
+# DPD Tracker — 
 Aplikacja webowa do masowego sprawdzania statusów przesyłek DPD na podstawie pliku Excel.
 
 ## Struktura projektu
